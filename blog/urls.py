@@ -11,6 +11,9 @@ from . import views_fbv, views_cbv, views_generic
 urlpatterns = [
     path('posts/', views_cbv.PostListAPIView.as_view()),
     path('posts/<int:pk>/', views_cbv.PostDetailAPIView.as_view()),
+
+    path('posts/<int:post_pk>/comments/', views_cbv.CommentListCreateAPIView.as_view()),
+    path('posts/<int:post_pk>/comments/<int:pk>/', views_cbv.CommentDetailAPIView.as_view()),
 ]
 
 # MƏRHƏLƏ 3 — Generic Views (final)
